@@ -6,7 +6,7 @@
 /*   By: bigbro <bigbro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 21:50:51 by bigbro            #+#    #+#             */
-/*   Updated: 2026/12/03 21:52:49 by bigbro           ###   ########.fr       */
+/*   Updated: 2026/12/07 15:11:23 by bigbro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,8 @@ int		ft_str_is_lowercase(char *str)
 	while (str[i] != '\0')
 	{
 		if (!(str[i] >= 'a' && str[i] <= 'z'))
-			return 0;
+			return (0);
 		i++;
 	}
-	return 1;
+	return (1);
 }
