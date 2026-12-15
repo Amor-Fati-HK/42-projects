@@ -6,7 +6,7 @@
 /*   By: bigbro <bigbro@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:02:14 by bigbro            #+#    #+#             */
-/*   Updated: 2026/12/12 14:44:27 by bigbro           ###   ########.fr       */
+/*   Updated: 2026/12/15 21:05:27 by bigbro           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,15 +19,17 @@ int		ft_atoi(char *str)
 	i = 0;
 	nb = 0;
 	min = 0;
-	while (str[i] != '\0')
+	while (str[i] == ' ' || (str[i] >= 9 && str[i] <= 13))
+		i++;
+	while (str[i] == '+' || str[i] == '-')
 	{
 		if (str[i] == '-')
 			min++;
-		if (str[i] >= '0' && str[i] <= '9')
-		{
-			nb = nb * 10;
-			nb = nb + (str[i] - '0');
-		}
+		i++;
+	}
+	while (str[i] >= '0' && str[i] <= '9')
+	{
+		nb = nb * 10 + (str[i] - '0');
 		i++;
 	}
 	if (min % 2 == 1)
